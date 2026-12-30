@@ -42,6 +42,7 @@ class Objective(BaseObjective):
                 "monash",
                 "ucr",
                 "yahoo",
+                "UCRAnomaly",
                 "mitdb",
                 "dummy-classification",
                 "dummy-eeg",
